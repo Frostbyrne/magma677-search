@@ -18,7 +18,13 @@ finite countermodel exists. This repository records structured SAT searches for 
    *Result:* UNSAT, so there is no countermodel, for every cyclic group `Z_n` with `n ≤ 14`.
    The encoding was sanity-checked: it recovers the known models on `Z_5` and `Z_11`, and finds none
    on `Z_7`.
-2. **Nonlinear extensions** `G × M`, with `(x,s) ◇ (y,t) = (x ◇ y, op_{x,y}(s,t))`, of a linear
+   *Also UNSAT (Actions run 47773043643):* dihedral groups D5, D6, D7, D8 (orders 10–16).
+3. **Γ-invariant magmas on coset spaces** `X = Γ/H` (`coset677.py`): `x0 ◇ y = φ(y)` with `φ`
+   `H`-equivariant and `x ◇ y = g_x φ(g_x⁻¹ y)`. This generalizes family 1 (which is `H = 1`).
+   If `H` fixes only `x0`, the model is idempotent, so E255 holds. *Result:* 161 instances, all UNSAT,
+   with `|X|` between 11 and 40, over S4, A4, A5, S5 and D4–D16 with cyclic subgroups `H`
+   (`results_coset_11_40.txt`). The run was stopped at a hard D16 instance.
+4. **Nonlinear extensions** `G × M`, with `(x,s) ◇ (y,t) = (x ◇ y, op_{x,y}(s,t))`, of a linear
    677-magma `G` that satisfies 255, with arbitrary fibre operations `op_{x,y}` (`ext677.py`).
    *Remark:* if a 677-magma has a congruence, left multiplications permute the classes, so the
    classes all have equal size. A countermodel with a quotient `G` is then exactly such an extension.

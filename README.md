@@ -36,6 +36,14 @@ finite countermodel exists. This repository records structured SAT searches for 
 
 These complement the exhaustive order-10 exclusion reported in teorth/equational_theories#1464.
 
+5. **Translation-invariant extensions of the non-idempotent F31 model** `x ◇ y = 5x − 4y + c` (`tiext677.py`).
+   This is the only translation-invariant linear 677 model without idempotents (ETP blueprint ch. 13).
+   It is a natural base because the critical fibre operation sits off the diagonal. The fibre operations
+   `op_{y−x}` depend only on the difference, so there are 31 operations in total.
+   *Result:* UNSAT for `|M| = 2, 3` (orders 62 and 93). `|M| = 4` (order 124) did not finish in 25 minutes.
+   *Validation:* with every fibre operation fixed to the `Z_5` model `2s − t`, the solver accepts the
+   order-155 product model, which checks as 677 ∧ 255, and rejects it once 255-failure is required.
+
 ## Reproduce
 
 ```sh

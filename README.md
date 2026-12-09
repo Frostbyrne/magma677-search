@@ -1,5 +1,7 @@
 # magma677-search: structured searches for a finite countermodel to E677 ⇒ E255
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25011756.svg)](https://doi.org/10.5281/zenodo.25011756)
+
 The **last open implication** of the [Equational Theories Project](https://github.com/teorth/equational_theories)
 (ETP Problem 8.1) asks whether every finite magma satisfying
 
